@@ -1,0 +1,23 @@
+<!-- Define que este documento usa o padrão HTML5, essencial para a tag canvas funcionar corretamente -->
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- O título que aparecerá na aba do navegador do aluno -->
+  <title>Pong</title>
+  
+  <!-- Importa o arquivo visual (CSS) que vai dar a cor de fundo e a borda do jogo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- A tag <canvas> é o "quadro em branco" onde o JavaScript vai desenhar os gráficos do jogo. 
+       Definimos uma largura (width) de 400px e altura (height) de 300px -->
+  <canvas id="game" width="400" height="300"></canvas>
+  
+  <!-- Importa a lógica do jogo (JavaScript). 
+       É uma ótima prática colocar o <script> no final do <body> para garantir que o 
+       <canvas> já foi criado na tela antes do JS tentar encontrá-lo! -->
+  <script src="game.js"></script>
+  
+</body>
+</html>

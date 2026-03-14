@@ -1,0 +1,2 @@
+#board { display: grid; grid-template-columns: repeat(3, 100px); gap: 5px; margin: auto; }
+.cell { width: 100px; height: 100px; cursor: pointer; }
